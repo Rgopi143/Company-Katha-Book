@@ -1,11 +1,11 @@
 # Company Katha Book - Render Deployment
 
 ## Service Configuration
-- **Service Type**: Web Service
-- **Runtime**: Node
+- **Service Type**: Static Site
+- **Root Directory**: `.` (root)
 - **Build Command**: `npm run build`
-- **Start Command**: `serve -s dist -l 3000`
 - **Publish Directory**: `dist`
+- **Node Version**: 18 or higher
 
 ## Environment Variables
 Set these in Render dashboard:
@@ -14,7 +14,7 @@ Set these in Render dashboard:
 
 ## Deployment Steps
 1. Connect your GitHub repository to Render
-2. Create a new Web Service
+2. Create a new **Static Site** (not Web Service)
 3. Configure settings above
 4. Add environment variables
 5. Deploy!
@@ -23,3 +23,4 @@ Set these in Render dashboard:
 - Render automatically handles HTTPS
 - Custom domains can be configured in dashboard
 - Auto-deploys on git push
+- No server needed - serves static files directly
